@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tinyflow"
+abstract: "A short and sweet implementation of flow matching models in the JAX ecosystem."
+type: software
+authors:
+  - family-names: "Raghavendra"
+    given-names: "Nikhil"
+doi: "10.5281/zenodo.22876650"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/nikhilr612/tinyflow"
+keywords:
+  - flow-matching
+  - stochastic-interpolants
+  - generative-models
+  - jax
+  - equinox
